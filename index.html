@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="semicolonは、初心者からプロクオリティのプロダクト開発まで学べる大学のWeb開発・UI/UXデザインサークルです。">
+  <meta name="keywords" content="semicolon, Web開発, プログラミングサークル, UI/UXデザイン, 大学サークル, Figma, React">
+  
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="semicolon | 大学Web開発・デザインサークル">
+  <meta property="og:description" content="ゼロから始める、クリエイティブなWeb開発＆デザイン。">
+  <meta property="og:image" content="assets/hero.png">
+  
+  <title>semicolon | Web開発・デザイン企業</title>
+  
+  <!-- CSS Stylesheet -->
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+
+  <!-- ==========================================
+       HEADER & NAVIGATION
+       ========================================== -->
+  <header>
+    <div class="container header-container">
+      <a href="#" class="logo" id="logo-link">
+        <span>&lt;/</span>semicolon<span class="logo-accent">&gt;</span>
+      </a>
+      
+      <nav>
+        <ul class="nav-menu" id="nav-menu">
+          <li><a href="#activities-detail" class="nav-link"><span>01.</span>企業紹介</a></li>
+          <li><a href="#about" class="nav-link"><span>02.</span>事業内容</a></li>
+          <li><a href="#members" class="nav-link"><span>03.</span>メンバー紹介</a></li>
+        </ul>
+      </nav>
+      
+      <button class="hamburger" id="hamburger" aria-label="Toggle Navigation Menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ==========================================
+       HERO SECTION (With CLI Terminal)
+       ========================================== -->
+  <section class="hero" id="hero-section">
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <h1>
+          理想を<br>
+          <span class="text-gradient">カタチに。</span>
+        </h1>
+        <p>
+          semicolonは、主にWeb開発を行います。顧客の方々に対して入念なヒアリングを行い、顧客の方々が理想とするWebサイトをJavaScript、CSS、HTMLを用いて作成します。また、SNSアカウントを持っていない顧客の方にはInstagramなどのアカウント作成、設定を行い、運用もしていく予定です。
+        </p>
+        <div style="display: flex; gap: 1rem;">
+          <a href="#activities-detail" class="btn btn-primary">企業紹介を見る</a>
+        </div>
+        
+        <!-- Quick Stats -->
+        <div class="hero-stats">
+          <div class="stat-item">
+            <span class="stat-number" id="stat-members">6</span>
+            <span class="stat-label">Active Members</span>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Interactive Retro CLI Terminal -->
+      <div class="terminal-window">
+        <div class="terminal-header">
+          <div class="terminal-buttons">
+            <span class="t-btn t-close"></span>
+            <span class="t-btn t-minimize"></span>
+            <span class="t-btn t-maximize"></span>
+          </div>
+          <div class="terminal-title">semicolon@terminal: ~</div>
+          <div></div>
+        </div>
+        <div class="terminal-body" id="term-body">
+          <div class="terminal-line">
+            <span class="t-output">Welcome to semicolon Console v1.0.0<br>Type 'help' to display available command tools.</span>
+          </div>
+          <div id="term-output"></div>
+          <div class="t-input-line">
+            <span class="t-prompt">$</span>
+            <input type="text" id="term-input" class="terminal-input" placeholder="help" autofocus autocomplete="off">
+            <span class="cursor-blink">_</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       DETAILED ACTIVITIES SECTION (Loaded from JSON)
+       ========================================== -->
+  <section class="section-padding" id="activities-detail">
+    <div class="container">
+      <div class="section-title">
+        <h2><span class="text-gradient-emerald">企業紹介</span></h2>
+        <p>semicolonについての紹介をします。</p>
+      </div>
+      <div class="activities-detail-grid" id="activities-list-container">
+        <!-- Rendered dynamically from data.json by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       ABOUT SECTION
+       ========================================== -->
+  <section class="section-padding" id="about">
+    <div class="container">
+      <div class="section-title">
+        <h2><span class="text-gradient">事業内容</span></h2>
+        <p>semicolonでは、主に下記二つの活動に取り組んでいます。</p>
+      </div>
+      
+      <div class="about-grid">
+        <!-- Card 2 -->
+        <div class="glass-card about-card">
+          <div class="card-icon">🌐</div>
+          <h3>Web開発</h3>
+          <p>現在AIによってWebサイト開発は非常に容易になっていますが、AIにとって複雑なモーションや、人間が心地よいと感じるような配色などは非常に難しいものです。我々semicolonでは顧客の方々のヒアリングを重要視し、人が見ていてワクワクしてくるような目を引くWebサイト制作をモットーにしています。</p>
+        </div>
+        <!-- Card 3 -->
+        <div class="glass-card about-card">
+          <div class="card-icon">📱</div>
+          <h3>SNS運用</h3>
+          <p>90%近いインターネット普及率を持つ現代の日本で、SNSによる拡散力は非常に強く、うまく使えば心強い味方になります。しかし、アカウント作成から難しい、なんのアプリを使用したらいいのかわからない、などと感じる人も多くいるため、デジタルネイティブの学生であり普段から様々なSNSに触れている我々semicolonがアカウント作成や動かし方、効果的な使い方などについてご相談に乗らせていただきます！</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+
+  <!-- ==========================================
+       MEMBERS SECTION (Loaded from JSON)
+       ========================================== -->
+  <section class="section-padding" id="members">
+    <div class="container">
+      <div class="section-title">
+        <h2>企業<span class="text-gradient">メンバー紹介</span></h2>
+        <p>semicolonのメンバーを紹介します、個性派勢ぞろいの企業です！</p>
+      </div>
+      <div class="members-grid" id="members-list-container">
+        <!-- Rendered dynamically from data.json by JS -->
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ==========================================
+       FOOTER
+       ========================================== -->
+  <footer>
+    <div class="container">
+      <a href="#" class="footer-logo">
+        <span>&lt;/</span>semicolon<span>&gt;</span>
+      </a>
+      <ul class="footer-nav">
+        <li><a href="#activities-detail" class="footer-nav-link">活動内容</a></li>
+        <li><a href="#about" class="footer-nav-link">サークル紹介</a></li>
+        <li><a href="#members" class="footer-nav-link">メンバー紹介</a></li>
+      </ul>
+      <p class="footer-copy">&copy; 2026 semicolon Circle. All Rights Reserved. Built with &hearts; by semicolon Members.</p>
+    </div>
+  </footer>
+
+
+
+  <!-- JavaScript File -->
+  <script src="data.js"></script>
+  <script src="index.js"></script>
+</body>
+</html>
